@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=5B93B8&center=true&vCenter=true&width=700&lines=Satisfa%C3%A7%C3%A3o%21+Vitor+Fernandes+%F0%9F%91%8B;Engenharia+de+Software+%2B+Dados;Transformando+dados+brutos+em+decis%C3%A3o;Automa%C3%A7%C3%A3o+%7C+Python+%7C+SQL+%7C+BI" alt="Typing SVG" />
 
-**Estagiário em dados e automação**
+**Estagiário em dados e automação • Arco Educação**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-fernandes-99625422b/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vitorfernandes11122006@gmail.com)
