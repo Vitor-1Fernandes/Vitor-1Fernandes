@@ -92,7 +92,7 @@ Automações em **Python, Pandas, Selenium e Tkinter** criadas no trabalho para 
 
 - Campeão do NEXT 2026: Melhor projeto de Engenharia de Software em parceria com a TOTVS
 - Liderança de projetos com casos de uso reais, usando design de software e metodologias ágeis
-- Algoritmos e estruturas de dados (árvores, grafos) e apresentações em público com storytelling
+- Algoritmos, estruturas de dados (árvores, grafos) e apresentações em público com storytelling
 
 ---
 
