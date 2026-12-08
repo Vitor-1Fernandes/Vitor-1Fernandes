@@ -17,9 +17,9 @@
 ```python
 class Vitor:
     nome       = "Vitor Fernandes dos Santos"
+    idade      = 19
     base       = "São Paulo, SP 🇧🇷"
     idiomas    = {"Português": "Nativo", "Inglês": "Avançado", "Alemão": "A2 (estudando)"}
-
 ```
 
 ## 📊 Impacto real, em números
